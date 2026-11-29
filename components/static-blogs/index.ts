@@ -70,8 +70,12 @@ import WhatAreLocalSeoServicesACompleteGuideForBusinessesBlog, {
 import WhySeoIsImportantForBusinessBlog, {
   whySeoIsImportantForBusinessBlog,
 } from "./blogs/why-seo-is-important-for-business";
+import HowMuchDoesSeoCostForASmallBusinessInFloridaIn2026Blog, {
+  howMuchDoesSeoCostForASmallBusinessInFloridaIn2026Blog,
+} from "./blogs/how-much-does-seo-cost-for-a-small-business-in-florida-in-2026";
 
 export const staticBlogs = [
+  howMuchDoesSeoCostForASmallBusinessInFloridaIn2026Blog,
   whySeoIsImportantForBusinessBlog,
   whatAreLocalSeoServicesACompleteGuideForBusinessesBlog,
   howToGetLeadsForYourBusinessBlog,
@@ -102,6 +106,8 @@ export const getStaticBlogBySlug = (slug: string) =>
   staticBlogs.find((blog) => blog.slug === slug);
 
 export const staticBlogComponents = {
+  [howMuchDoesSeoCostForASmallBusinessInFloridaIn2026Blog.slug]:
+    HowMuchDoesSeoCostForASmallBusinessInFloridaIn2026Blog,
   [whySeoIsImportantForBusinessBlog.slug]: WhySeoIsImportantForBusinessBlog,
   [howMuchDoSeoServicesCostBlog.slug]: HowMuchDoSeoServicesCostBlog,
   [firstClickVsLastClickAttributionMarketingBlog.slug]:
