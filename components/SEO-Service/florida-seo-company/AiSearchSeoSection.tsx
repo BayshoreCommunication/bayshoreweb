@@ -42,7 +42,7 @@ const aiSearchCards = [
 
 export default function AiSearchSeoSection() {
   return (
-    <section className="bg-[#F8FAFC] py-16 md:py-32">
+    <section className="bg-[#F8FAFC] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Heading */}
         <div className="mx-auto max-w-[960px] text-left md:text-center">
@@ -50,13 +50,13 @@ export default function AiSearchSeoSection() {
             Why AI Search Is Changing{" "}
             <span className="text-[#FF6F00]">SEO for Florida Businesses</span> in 2026
           </h2>
-          <p className="mx-auto mt-6 max-w-[800px] text-[15px] leading-7 text-black/70 md:text-[18px]">
+          <p className="mx-auto mt-5 max-w-[800px] text-[15px] leading-7 text-black/70 md:text-[18px]">
             Artificial intelligence is altering how audiences locate information, requiring brands to optimize for AI engines or risk losing digital search authority.
           </p>
         </div>
 
         {/* Cards */}
-        <div className="mx-auto mt-12 grid max-w-[1400px] grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 justify-center">
+        <div className="mx-auto mt-8 grid max-w-[1400px] grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 justify-center">
           {aiSearchCards.map((card, index) => {
             const Icon = card.Icon;
 
@@ -103,13 +103,13 @@ export default function AiSearchSeoSection() {
                   </div>
                 </div>
 
-                <h3 className="mt-6 text-[20px] font-bold leading-[1.3] text-[#081B4B] text-center">
+                <h3 className="mt-5 text-[20px] font-bold leading-[1.3] text-[#081B4B] text-center">
                   {card.title}
                 </h3>
 
                 <div className="mt-4 h-[3px] w-12 bg-[#FF6F00] mx-auto" />
 
-                <p className="mt-5 text-[15px] leading-7 text-black/70 text-center flex-grow">
+                <p className="mt-4 text-[15px] leading-7 text-black/70 text-center flex-grow">
                   {card.description}
                 </p>
               </div>
@@ -118,7 +118,7 @@ export default function AiSearchSeoSection() {
         </div>
 
         {/* Advisory Note */}
-        <div className="mx-auto mt-12 max-w-[1000px] rounded-2xl border border-[#FF6F00]/20 bg-[#FFF8F3] p-6 text-center md:p-8">
+        <div className="mx-auto mt-8 max-w-[1000px] rounded-2xl border border-[#FF6F00]/20 bg-[#FFF8F3] p-6 text-center md:p-8">
           <div className="flex items-center justify-center gap-2 text-[#FF6F00] font-bold text-[16px] mb-2">
             <Info size={20} />
             <span>Important Industry Notice</span>

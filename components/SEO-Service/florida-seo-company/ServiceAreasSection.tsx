@@ -109,7 +109,7 @@ export default function ServiceAreasSection() {
   };
 
   return (
-    <section className="bg-white py-16 md:py-32">
+    <section className="bg-white py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Header */}
         <div className="mx-auto max-w-[1100px] text-center">
@@ -122,15 +122,15 @@ export default function ServiceAreasSection() {
             <span className="text-[#FF6F00]">Florida</span> and Surrounding Markets
           </h2>
 
-          <div className="mx-auto mt-6 h-1 w-16 bg-[#FF6F00]" />
+          <div className="mx-auto mt-5 h-1 w-16 bg-[#FF6F00]" />
 
-          <p className="mx-auto mt-8 max-w-[1000px] text-[16px] leading-8 text-black/70 md:text-[20px]">
+          <p className="mx-auto mt-6 max-w-[1000px] text-[16px] leading-8 text-black/70 md:text-[20px]">
             Bayshore Communication supports businesses throughout the state from its Tampa base. We never copy one strategy across every location. Each plan reflects that exact market competition, customer behavior, industry demands, and service area.
           </p>
         </div>
 
         {/* Content Grids */}
-        <div className="mt-12 grid gap-8 lg:mt-20 lg:grid-cols-3">
+        <div className="mt-8 grid gap-6 lg:mt-12 lg:grid-cols-3">
           {/* Column 1: Cities and Markets */}
           <div
             className="
@@ -152,7 +152,7 @@ export default function ServiceAreasSection() {
               </h3>
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-2.5">
+            <div className="mt-6 flex flex-wrap gap-2.5">
               {citiesAndMarkets.map((city) => {
                 const linkUrl = getUniqueLink(city);
                 return linkUrl ? (
@@ -196,7 +196,7 @@ export default function ServiceAreasSection() {
               </h3>
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-2.5">
+            <div className="mt-6 flex flex-wrap gap-2.5">
               {floridaRegions.map((region) => (
                 <span
                   key={region}
@@ -229,7 +229,7 @@ export default function ServiceAreasSection() {
               </h3>
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-2.5">
+            <div className="mt-6 flex flex-wrap gap-2.5">
               {industries.map((industry) => {
                 const linkUrl = getUniqueLink(industry);
                 return linkUrl ? (

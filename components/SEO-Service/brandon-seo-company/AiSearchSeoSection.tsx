@@ -48,7 +48,7 @@ const aiSearchCards = [
 
 export default function AiSearchSeoSection() {
   return (
-    <section className="bg-[#F8FAFC] py-16 md:py-32">
+    <section className="bg-[#F8FAFC] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Heading */}
         <div className="mx-auto max-w-[900px] text-left md:text-center">
@@ -57,13 +57,13 @@ export default function AiSearchSeoSection() {
             <span className="text-[#FF6F00]">Brandon</span> Florida
             Businesses in 2026
           </h2>
-          <p className="mt-6 text-[16px] leading-8 text-[#081B4B]/70 md:text-[18px]">
+          <p className="mt-5 text-[16px] leading-8 text-[#081B4B]/70 md:text-[18px]">
             Google&apos;s AI Overviews now answer questions directly on results page. Brandon SEO company offers effective strategies to give answers to your target audience for business related queries.
           </p>
         </div>
 
         {/* Cards */}
-        <div className="mx-auto mt-14 grid max-w-[1120px] grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto mt-14 grid max-w-[1120px] grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {aiSearchCards.map((card, index) => {
             const Icon = card.Icon;
 
@@ -110,13 +110,13 @@ export default function AiSearchSeoSection() {
                   </div>
                 </div>
 
-                <h3 className="mt-6 text-[22px] font-bold leading-[1.35] text-[#081B4B]">
+                <h3 className="mt-5 text-[22px] font-bold leading-[1.35] text-[#081B4B]">
                   {card.title}
                 </h3>
 
-                <div className="mt-5 h-[3px] w-12 bg-[#FF6F00] mx-auto" />
+                <div className="mt-4 h-[3px] w-12 bg-[#FF6F00] mx-auto" />
 
-                <p className="mt-6 text-[15px] leading-8 text-black/70 max-w-[300px] mx-auto">
+                <p className="mt-5 text-[15px] leading-8 text-black/70 max-w-[300px] mx-auto">
                   {card.description}
                 </p>
               </div>

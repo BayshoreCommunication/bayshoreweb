@@ -130,7 +130,7 @@ function RoiCard({ item }: { item: { icon: typeof Target; title: string; descrip
 
           <div className="mt-4 h-[3px] w-12 bg-[#FF6F00]" />
 
-          <p className="mt-5 text-[15px] leading-8 text-black/65">
+          <p className="mt-4 text-[15px] leading-8 text-black/65">
             {item.description}
           </p>
         </div>
@@ -143,7 +143,7 @@ export default function SeoRoiSection() {
   return (
     <div>
       {/* ── Section 1: Real Results ── */}
-      <section className="bg-white py-6 md:py-20">
+      <section className="bg-white py-6 md:py-12">
         <div className="mx-auto max-w-[1620px] px-8 md:px-8">
           {/* Header */}
           <div className="text-center">
@@ -154,15 +154,15 @@ export default function SeoRoiSection() {
               <span className="font-bold text-[#081B4B]">REAL RESULTS</span>
             </div>
 
-            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-8 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
+            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-6 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
               Real Results of Using Local SEO
               <br />
               <span className="text-[#FF6F00]">for Florida Law Firms</span>
             </h2>
 
-            <div className="mx-auto mt-6 h-1 w-16 bg-[#FF6F00]" />
+            <div className="mx-auto mt-5 h-1 w-16 bg-[#FF6F00]" />
 
-            <p className="mx-auto mt-8 max-w-[900px] text-[16px] leading-8 text-black/60 md:text-[20px]">
+            <p className="mx-auto mt-6 max-w-[900px] text-[16px] leading-8 text-black/60 md:text-[20px]">
               Bayshore Communication provides exceptional local SEO for lawyers
               Florida achieving immense growth in Google Business Profile
               impressions and more user interactions, enhancing client leads
@@ -170,7 +170,7 @@ export default function SeoRoiSection() {
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
             {realResultsCards.map((item, index) => (
               <RoiCard key={index} item={item} />
             ))}
@@ -179,7 +179,7 @@ export default function SeoRoiSection() {
       </section>
 
       {/* ── Section 2: The ROI ── */}
-      <section className="bg-[#F8FAFC] py-6 md:py-20 md:mb-16">
+      <section className="bg-[#F8FAFC] py-6 md:py-12 md:mb-16">
         <div className="mx-auto max-w-[1620px] px-8 md:px-8">
           <div className="text-center">
             <div className="inline-flex items-center gap-3 rounded-full border border-black/10 bg-white px-5 py-3">
@@ -189,15 +189,15 @@ export default function SeoRoiSection() {
               <span className="font-bold text-[#081B4B]">THE ROI OF LOCAL SEO</span>
             </div>
 
-            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-8 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
+            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-6 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
               The ROI of Local SEO for
               <br />
               <span className="text-[#FF6F00]">Florida Law Firms</span>
             </h2>
 
-            <div className="mx-auto mt-6 h-1 w-16 bg-[#FF6F00]" />
+            <div className="mx-auto mt-5 h-1 w-16 bg-[#FF6F00]" />
 
-            <p className="mx-auto mt-8 max-w-[900px] text-[16px] leading-8 text-black/60 md:text-[20px]">
+            <p className="mx-auto mt-6 max-w-[900px] text-[16px] leading-8 text-black/60 md:text-[20px]">
               Reach up to 85% of potential clients for your law firm with
               Bayshore Communications&apos; local SEO for lawyers Florida. Our
               localized content, review strategy and consistent NAP bring in
@@ -207,7 +207,7 @@ export default function SeoRoiSection() {
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
             {roiCards.map((item, index) => (
               <RoiCard key={index} item={item} />
             ))}

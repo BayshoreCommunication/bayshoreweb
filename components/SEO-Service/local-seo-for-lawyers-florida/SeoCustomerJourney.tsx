@@ -49,7 +49,7 @@ const seoSteps = [
 
 export default function SeoCustomerJourney() {
   return (
-    <section className="bg-[#FFFFFF] py-16 md:py-32">
+    <section className="bg-[#FFFFFF] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Header */}
         <div className="mx-auto max-w-[900px] text-center">
@@ -59,7 +59,7 @@ export default function SeoCustomerJourney() {
             <span className="text-[#FF6F00]">Paying Clients</span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-[900px] text-[15px] leading-7 text-black/70 md:text-[18px] md:leading-8">
+          <p className="mx-auto mt-5 max-w-[900px] text-[15px] leading-7 text-black/70 md:text-[18px] md:leading-8">
             Florida&apos;s competitive legal industry creates a challenging
             acquaintance stage for qualified attorneys to differentiate
             themselves. Local SEO for law firms effectively transforms searches
@@ -70,7 +70,7 @@ export default function SeoCustomerJourney() {
         </div>
 
         {/* Cards */}
-        <div className="mt-12 md:mt-24 grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div className="mt-8 md:mt-14 grid grid-cols-1 gap-6 lg:grid-cols-2">
           {seoSteps.map((step) => (
             <div
               key={step.number}
@@ -104,7 +104,7 @@ export default function SeoCustomerJourney() {
                 className="
                   relative
 
-                  h-[280px]
+                  h-[170px] md:h-[280px]
                   w-full
 
                   md:h-[250px]
@@ -164,7 +164,7 @@ export default function SeoCustomerJourney() {
                   </h3>
                 </div>
 
-                <p className="mt-5 text-[15px] leading-7 text-black/70 md:text-[16px] md:leading-8">
+                <p className="mt-4 text-[15px] leading-7 text-black/70 md:text-[16px] md:leading-8">
                   {step.description}
                 </p>
                 {(() => {
@@ -185,7 +185,7 @@ export default function SeoCustomerJourney() {
         </div>
 
         {/* Footer note */}
-        <p className="mx-auto mt-10 max-w-[900px] text-center text-[15px] leading-8 text-black/60 md:text-[17px]">
+        <p className="mx-auto mt-6 max-w-[900px] text-center text-[15px] leading-8 text-black/60 md:text-[17px]">
           For Florida Legal SEO, seasonal demand varies and influences search
           volume. Moreover, regional differences necessitate personalized
           strategies in spite of high competition for legal services.

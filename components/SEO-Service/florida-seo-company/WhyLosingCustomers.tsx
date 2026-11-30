@@ -33,7 +33,7 @@ const cards = [
 
 export default function WhyLosingCustomers() {
   return (
-    <section className="bg-[#FAFAFA] py-16 md:py-32">
+    <section className="bg-[#FAFAFA] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Heading */}
         <div className="max-w-[860px]">
@@ -44,7 +44,7 @@ export default function WhyLosingCustomers() {
             <br />
             <span className="text-[#FF6F00]">Without SEO</span>
           </h2>
-          <div className="mt-6 space-y-4 text-[16px] leading-8 text-black/70 md:text-[18px]">
+          <div className="mt-5 space-y-4 text-[16px] leading-8 text-black/70 md:text-[18px]">
             <p>
               Weak organic visibility rarely announces itself. Instead, it shows up as quiet phones, empty calendars, and slow revenue months. These hidden losses stem from a few core issues.
             </p>
@@ -52,7 +52,7 @@ export default function WhyLosingCustomers() {
         </div>
 
         {/* Cards */}
-        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {cards.map((card) => (
             <div
               key={card.number}
@@ -95,12 +95,12 @@ export default function WhyLosingCustomers() {
               </div>
 
               {/* Title */}
-              <h3 className="mt-8 text-[22px] font-bold leading-[1.3] text-black">
+              <h3 className="mt-6 text-[22px] font-bold leading-[1.3] text-black">
                 {card.title}
               </h3>
 
               {/* Description */}
-              <p className="mt-6 text-[15px] leading-7 text-black/70 flex-grow">
+              <p className="mt-5 text-[15px] leading-7 text-black/70 flex-grow">
                 {card.description}
               </p>
             </div>

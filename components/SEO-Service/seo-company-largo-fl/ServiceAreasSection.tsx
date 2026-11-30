@@ -166,7 +166,7 @@ export default function ServiceAreasSection() {
     return route;
   };
   return (
-    <section className="bg-white py-16 md:py-32">
+    <section className="bg-white py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Header */}
         <div className="mx-auto max-w-[1100px] text-center">
@@ -178,13 +178,13 @@ export default function ServiceAreasSection() {
             and Surrounding Areas
           </h2>
 
-          <p className="mx-auto mt-8 max-w-[1000px] text-[16px] leading-8 text-black/70 md:text-[20px]">
+          <p className="mx-auto mt-6 max-w-[1000px] text-[16px] leading-8 text-black/70 md:text-[20px]">
             Bayshore Communication serves businesses throughout Largo and across the broader Pinellas County market consistently. We understand how search behavior and local competition differ across every community in the region.
           </p>
         </div>
 
         {/* Content */}
-        <div className="mt-12 grid gap-8 lg:mt-20 lg:grid-cols-[1.7fr_1fr]">
+        <div className="mt-8 grid gap-6 lg:mt-12 lg:grid-cols-[1.7fr_1fr]">
           {/* Left Card */}
           <div
             className="
@@ -206,7 +206,7 @@ export default function ServiceAreasSection() {
               </h3>
             </div>
 
-            <div className="mt-10 grid gap-10 md:grid-cols-2">
+            <div className="mt-6 grid gap-6 md:grid-cols-2">
               {businessTypes.map((category, index) => {
                 const Icon = category.icon;
 
@@ -220,7 +220,7 @@ export default function ServiceAreasSection() {
                       </h4>
                     </div>
 
-                    <div className="mt-5 flex flex-wrap gap-3">
+                    <div className="mt-4 flex flex-wrap gap-3">
                       {category.items.map((item) => {
                 const linkUrl = getUniqueLink(item);
                 const itemName = typeof item === "string" ? item : (item as any).name;
@@ -270,7 +270,7 @@ export default function ServiceAreasSection() {
               </h3>
             </div>
 
-            <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
               {communities.map((community, index) => {
                 const text = getSeoLocationName(community, index);
                 const linkUrl = getUniqueLink(community);

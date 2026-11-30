@@ -43,10 +43,10 @@ const mistakes = [
 
 export default function CommonSeoMistakes() {
   return (
-    <section className="bg-[#F9FAFA] py-16 md:py-32">
+    <section className="bg-[#F9FAFA] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Header */}
-        <div className="grid gap-8 lg:grid-cols-[1fr_380px] lg:items-start">
+        <div className="grid gap-6 lg:grid-cols-[1fr_380px] lg:items-start">
           <div>
             <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] max-w-[780px] font-bold leading-[1.05] text-black">
               Common <span className="text-[#FF6F00]">SEO</span> Mistakes{" "}
@@ -66,7 +66,7 @@ export default function CommonSeoMistakes() {
         </div>
 
         {/* Main Image */}
-        <div className="mt-10 overflow-hidden rounded-[24px] ">
+        <div className="mt-6 overflow-hidden rounded-[24px] ">
           <Image
             src={images.commonSeoMistakesSection.commonSeoMistakesBanner.src}
             alt={images.commonSeoMistakesSection.commonSeoMistakesBanner.alt}
@@ -86,7 +86,7 @@ export default function CommonSeoMistakes() {
         </div></div>
 
         {/* Cards */}
-        <div className="mt-10 overflow-hidden rounded-[24px] border border-black/5 bg-white">
+        <div className="mt-6 overflow-hidden rounded-[24px] border border-black/5 bg-white">
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3">
             {mistakes.map((item, index) => (
               <div

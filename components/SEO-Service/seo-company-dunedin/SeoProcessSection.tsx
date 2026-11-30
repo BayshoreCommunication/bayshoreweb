@@ -67,7 +67,7 @@ const processSteps = [
 
 export default function SeoProcessSection() {
   return (
-    <section className="relative bg-[#FBFBFB] py-16 md:py-32">
+    <section className="relative bg-[#FBFBFB] py-8 md:py-16">
       {/* Background Pattern */}
       <div className="pointer-events-none absolute bottom-0 left-0 h-[420px] w-[420px] md:h-[600px] md:w-[600px]">
         <Image
@@ -79,7 +79,7 @@ export default function SeoProcessSection() {
       </div>
 
       <div className="relative z-10 mx-auto max-w-[1620px] px-8 md:px-8">
-        <div className="grid items-start gap-10 lg:grid-cols-[460px_minmax(0,1fr)] xl:grid-cols-[500px_minmax(0,1fr)] lg:gap-12">
+        <div className="grid items-start gap-6 lg:grid-cols-[460px_minmax(0,1fr)] xl:grid-cols-[500px_minmax(0,1fr)] lg:gap-12">
           {/* Left Content */}
           <div className="h-fit lg:sticky lg:top-24">
             <span className="text-xl font-bold uppercase tracking-wider text-[#FF6F00]">
@@ -100,7 +100,7 @@ export default function SeoProcessSection() {
 
             <div className="mt-7 h-[2px] w-14 bg-[#FF6F00]" />
 
-            <div className="mt-7 max-w-[380px] space-y-6 text-[16px] leading-8 text-[#081B4B]/75">
+            <div className="mt-7 max-w-[380px] space-y-4 text-[16px] leading-8 text-[#081B4B]/75">
               <p>
                 Bayshore Communication starts with a thorough look at your needs and gets right into a seven-step SEO process that fits Dunedin, Florida’s unique landscape. Every stage pushes things forward, and you actually see progress as each piece falls into place. The approach gets smarter with every round because they fine-tune it based on what works in real life. Early wins guide the next moves, so there’s always something learned. That pace picks up since they’re always tweaking things along the way. The whole system runs on proof, nothing changes without real results backing it up.
               </p>
@@ -111,7 +111,7 @@ export default function SeoProcessSection() {
               className="
                 group
                 relative
-                mt-10
+                mt-6
                 flex
                 h-[52px]
                 items-center

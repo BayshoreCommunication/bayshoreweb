@@ -33,7 +33,7 @@ const cards = [
 
 export default function WhyLosingCustomers() {
   return (
-    <section className="bg-[#FAFAFA] py-16 md:py-32">
+    <section className="bg-[#FAFAFA] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Heading */}
         <div className="max-w-[820px]">
@@ -44,7 +44,7 @@ export default function WhyLosingCustomers() {
             <br />
             <span className="text-[#FF6F00]">Without SEO</span>
           </h2>
-          <div className="mt-6 space-y-4 text-[16px] leading-8 text-black/70 md:text-[18px]">
+          <div className="mt-5 space-y-4 text-[16px] leading-8 text-black/70 md:text-[18px]">
             <p>
               In Florida, Tampa is one of the most competitive legal markets. When someone needs a personal injury attorney, a family law firm, or a criminal defense lawyer, their first move is almost always a Google search. If your firm does not appear on that first page, you simply do not exist to that potential client.
             </p>
@@ -55,7 +55,7 @@ export default function WhyLosingCustomers() {
         </div>
 
         {/* Cards */}
-        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {cards.map((card) => (
             <div
               key={card.number}
@@ -98,12 +98,12 @@ export default function WhyLosingCustomers() {
               </div>
 
               {/* Title */}
-              <h3 className="mt-8 text-[24px] font-bold leading-[1.25] text-black">
+              <h3 className="mt-6 text-[24px] font-bold leading-[1.25] text-black">
                 {card.title}
               </h3>
 
               {/* Description */}
-              <p className="mt-6 text-[16px] leading-8 text-black/70">
+              <p className="mt-5 text-[16px] leading-8 text-black/70">
                 {card.description}
               </p>
             </div>

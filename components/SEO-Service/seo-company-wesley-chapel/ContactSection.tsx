@@ -69,10 +69,10 @@ export default function ContactSection() {
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white via-white/95 to-white/85" />
 
       <div className="relative mx-auto max-w-[1420px] px-5 md:px-8">
-        <div className="grid gap-10 lg:grid-cols-[480px_minmax(0,1fr)] lg:gap-16 xl:gap-20">
+        <div className="grid gap-6 lg:grid-cols-[480px_minmax(0,1fr)] lg:gap-10 xl:gap-8">
           {/* Left Side */}
           <div className="pt-2 md:pt-12">
-            <div className="mb-8 flex items-center gap-4 text-[#FF6F00]">
+            <div className="mb-6 flex items-center gap-4 text-[#FF6F00]">
               <div className="h-px w-12 bg-[#FF6F00]" />
 
               <MapPin size={18} />
@@ -98,12 +98,12 @@ export default function ContactSection() {
               </span>
             </h2>
 
-            <p className="mt-8 max-w-[440px] text-[17px] leading-8 text-black/70 md:text-[19px]">
+            <p className="mt-6 max-w-[440px] text-[17px] leading-8 text-black/70 md:text-[19px]">
               Start building a stronger local search presence that brings more
               Wesley Chapel customers directly to your business.
             </p>
 
-            <div className="mt-12 space-y-5">
+            <div className="mt-8 space-y-5">
               {[
                 {
                   icon: TrendingUp,
@@ -153,7 +153,7 @@ export default function ContactSection() {
               "
             >
               {success ? (
-                <div className="flex flex-col items-center justify-center py-12 text-center">
+                <div className="flex flex-col items-center justify-center py-8 text-center">
                   <div className="relative mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-[#FF6F00]/10 text-[#FF6F00]">
                     <span className="absolute inset-0 rounded-full bg-[#FF6F00]/5 animate-ping" />
                     <svg
@@ -183,7 +183,7 @@ export default function ContactSection() {
                   </button>
                 </div>
               ) : (
-                <form ref={formRef} onSubmit={sendEmail} className="space-y-6">
+                <form ref={formRef} onSubmit={sendEmail} className="space-y-4">
                 <div className="grid gap-5 md:grid-cols-2">
                   <Field
                     icon={<User size={17} />}

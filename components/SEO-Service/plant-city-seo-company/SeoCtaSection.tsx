@@ -18,12 +18,12 @@ export default function SeoCtaSection() {
           <div className="absolute inset-0 bg-[#081B4B]/70" />
 
           {/* Content */}
-          <div className="relative z-10 flex min-h-[320px] flex-col items-center justify-center px-6 py-12 text-center md:min-h-[420px]">
+          <div className="relative z-10 flex min-h-[320px] flex-col items-center justify-center px-6 py-8 text-center md:min-h-[420px]">
             <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] max-w-[1200px] font-bold leading-[1.15] text-white">
               Your Search for the Right Plant City Florida SEO Company Ends Here
             </h2>
 
-            <p className="mt-5 max-w-[760px] text-[15px] leading-7 text-white/90 md:text-[18px] md:leading-8">
+            <p className="mt-4 max-w-[760px] text-[15px] leading-7 text-white/90 md:text-[18px] md:leading-8">
               Bayshore Communication has built SEO strategies for businesses across medical, law, tax, real estate, travel, retail and more services. At our Plant City SEO company we understand Hillsborough County search behavior, local buyer psychology and technical standards. We bring all of that to every campaign and results show up in rankings, traffic and revenue.
             </p>
 
@@ -34,7 +34,7 @@ export default function SeoCtaSection() {
               className="
                 group
                 relative
-                mt-8
+                mt-6
                 inline-flex
                 h-[52px]
                 items-center

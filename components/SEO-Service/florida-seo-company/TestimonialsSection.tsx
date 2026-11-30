@@ -46,10 +46,10 @@ const testimonials = [
 
 export default function TestimonialsSection() {
   return (
-    <section className="overflow-hidden pt-12 pb-4 md:pt-24 md:pb-6">
+    <section className="overflow-hidden pt-12 pb-4 md:pt-16 md:pb-6">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Header */}
-        <div className="grid gap-10 lg:grid-cols-2 lg:items-end">
+        <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-black/10 bg-white px-5 py-3 shadow-sm">
               <ArrowUpRight size={16} className="text-[#FF6F00]" />
@@ -58,7 +58,7 @@ export default function TestimonialsSection() {
               </span>
             </div>
 
-            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mt-6 font-bold leading-[1.1] text-black">
+            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mt-5 font-bold leading-[1.1] text-black">
               What Our Florida{" "}
               <span className="text-[#FF6F00]">Clients Are Saying</span>
             </h2>
@@ -73,7 +73,7 @@ export default function TestimonialsSection() {
         </div>
 
         {/* Slider */}
-        <div className="relative mt-10 md:mt-14">
+        <div className="relative mt-6 md:mt-14">
           {/* Prev */}
           <button
             type="button"
@@ -196,11 +196,11 @@ export default function TestimonialsSection() {
                         ))}
                       </div>
 
-                      <p className="mt-6 text-[16px] leading-8 text-black/80">
+                      <p className="mt-5 text-[16px] leading-8 text-black/80">
                         &ldquo;{item.review}&rdquo;
                       </p>
 
-                      <div className="mt-8 border-t border-black/10 pt-6">
+                      <div className="mt-6 border-t border-black/10 pt-6">
                         <div className="flex items-center gap-4">
                           <div
                             className="

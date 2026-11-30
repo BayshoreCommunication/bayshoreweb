@@ -28,7 +28,7 @@ export default function SeoFaqSection() {
   const [openFaq, setOpenFaq] = useState<number>(0);
 
   return (
-    <section className="pt-4 pb-12 md:pt-10 md:pb-20">
+    <section className="pt-4 pb-12 md:pt-10 md:pb-12">
       <div className="mx-auto max-w-[1620px] px-4 md:px-8">
         <div className="px-4 py-8 md:px-10 md:py-12 shadow-[0_10px_40px_rgba(0,0,0,0.04)]">
           {/* Header */}
@@ -50,7 +50,7 @@ export default function SeoFaqSection() {
               <span className="font-semibold text-[#FF6F00]">FAQ</span>
             </div>
 
-            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mt-6 font-bold leading-[1.08] text-black">
+            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mt-5 font-bold leading-[1.08] text-black">
               Fort Myers Law Firm SEO
               <br />
               <span className="text-[#FF6F00]">
@@ -58,14 +58,14 @@ export default function SeoFaqSection() {
               </span>
             </h2>
 
-            <p className="mx-auto mt-6 max-w-[700px] text-[16px] leading-8 text-black/70 md:text-[20px]">
+            <p className="mx-auto mt-5 max-w-[700px] text-[16px] leading-8 text-black/70 md:text-[20px]">
               Get clear answers to the most common SEO questions from Fort
               Myers law firm owners.
             </p>
           </div>
 
           {/* FAQ List */}
-          <div className="mx-auto mt-8 max-w-[1200px] space-y-4 md:mt-10 md:space-y-5">
+          <div className="mx-auto mt-6 max-w-[1200px] space-y-4 md:mt-10 md:space-y-5">
             {faqs.map((faq, index) => {
               const isOpen = openFaq === index;
 

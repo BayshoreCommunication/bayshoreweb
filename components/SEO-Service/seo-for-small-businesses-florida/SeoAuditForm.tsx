@@ -59,10 +59,10 @@ export default function SeoAuditForm() {
   `;
 
   return (
-    <section className="bg-[#FFFFFF] py-16 md:py-32">
+    <section className="bg-[#FFFFFF] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Header */}
-        <div className="grid items-start gap-10 lg:grid-cols-[1fr_420px] lg:gap-24">
+        <div className="grid items-start gap-6 lg:grid-cols-[1fr_420px] lg:gap-24">
           <div>
             <h2
               className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] max-w-[660px] font-bold leading-[0.95] tracking-[-0.02em]"
@@ -85,7 +85,7 @@ export default function SeoAuditForm() {
         <div
           className="
             mx-auto
-            mt-12
+            mt-8
             max-w-[1620px]
 
             rounded-[28px]
@@ -106,7 +106,7 @@ export default function SeoAuditForm() {
           "
         >
           {success ? (
-            <div className="flex flex-col items-center justify-center py-12 text-center">
+            <div className="flex flex-col items-center justify-center py-8 text-center">
               <div className="relative mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-[#FF6F00]/10 text-[#FF6F00]">
                 <span className="absolute inset-0 rounded-full bg-[#FF6F00]/5 animate-ping" />
                 <svg

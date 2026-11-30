@@ -44,9 +44,9 @@ const services = [
 
 export default function SeoServicesSection() {
   return (
-    <section className="bg-white py-16 md:py-32">
+    <section className="bg-white py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
-        <div className="grid gap-8 lg:grid-cols-[430px_minmax(0,1fr)] xl:gap-12 xl:grid-cols-[500px_minmax(0,1040px)] 2xl:gap-14 2xl:grid-cols-[520px_minmax(0,1040px)]">
+        <div className="grid gap-6 lg:grid-cols-[430px_minmax(0,1fr)] xl:gap-8 xl:grid-cols-[500px_minmax(0,1040px)] 2xl:gap-10 2xl:grid-cols-[520px_minmax(0,1040px)]">
           {/* Left Content */}
           <div className="lg:sticky lg:top-24 h-fit">
             <span className="text-xl font-semibold uppercase tracking-wider text-[#FF6F00]">
@@ -69,9 +69,9 @@ export default function SeoServicesSection() {
               AI-Driven Search Era
             </h2>
 
-            <div className="mt-6 h-1 w-20 bg-[#FF6F00]" />
+            <div className="mt-5 h-1 w-20 bg-[#FF6F00]" />
 
-            <div className="mt-8 space-y-6 text-[15px] leading-8 text-black/70 md:text-[16px]">
+            <div className="mt-6 space-y-4 text-[15px] leading-8 text-black/70 md:text-[16px]">
               <p>
                 Modern dental SEO goes far beyond keyword placement and standard link building tactics alone. Our SEO services for dentists in Tampa cover every layer of search visibility, from technical foundations to authority-driven content.
               </p>
@@ -85,7 +85,7 @@ export default function SeoServicesSection() {
               className="
                 group
                 relative
-                mt-10
+                mt-6
                 flex
                 h-[52px]
                 items-center
@@ -143,7 +143,7 @@ export default function SeoServicesSection() {
                 </div>
 
                 <div className="w-full">
-                  <div className="relative w-full h-[250px] overflow-hidden rounded-[16px]">
+                  <div className="relative w-full h-[150px] md:h-[250px] overflow-hidden rounded-[16px]">
                     {(() => {
                       const imgData = Object.values(images.seoServicesSection).find(
                         (item) => item.src === service.image

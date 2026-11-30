@@ -61,7 +61,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative mx-auto flex min-h-screen max-w-[1620px] items-center px-8 py-8 md:px-8 md:py-16">
+      <div className="relative mx-auto flex min-h-[600px] md:min-h-[720px] max-w-[1620px] items-center px-8 py-8 md:px-8 md:py-16">
         <div className="grid w-full items-center gap-14 lg:grid-cols-[1fr_430px] xl:gap-24">
           {/* Left Content */}
           <div>

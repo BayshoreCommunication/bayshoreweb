@@ -49,7 +49,7 @@ const resultCards = [
 
 export default function SeoRoiSection() {
   return (
-    <section className="bg-white py-16 md:py-24">
+    <section className="bg-white py-8 md:py-14">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Part 1: Real Results */}
         <div className="text-center">
@@ -83,7 +83,7 @@ export default function SeoRoiSection() {
             <span className="font-bold text-[#081B4B]">VERIFIED PERFORMANCE</span>
           </div>
 
-          <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-8 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
+          <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-6 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
             Real Results for Real
             <br />
             <span className="text-[#FF6F00]">
@@ -91,15 +91,15 @@ export default function SeoRoiSection() {
             </span>
           </h2>
 
-          <div className="mx-auto mt-6 h-1 w-16 bg-[#FF6F00]" />
+          <div className="mx-auto mt-5 h-1 w-16 bg-[#FF6F00]" />
 
-          <p className="mx-auto mt-8 max-w-[900px] text-[16px] leading-8 text-black/60 md:text-[20px]">
+          <p className="mx-auto mt-6 max-w-[900px] text-[16px] leading-8 text-black/60 md:text-[20px]">
             Verified, measurable outcomes are the standard Bayshore Communication holds itself to. Spring Hill, Florida, businesses that invest in a consistently executed SEO program see sustained improvement across every performance measure that connects directly to revenue growth.
           </p>
         </div>
 
         {/* Results Cards Grid */}
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
           {resultCards.map((item, index) => {
             const Icon = item.icon;
 
@@ -156,7 +156,7 @@ export default function SeoRoiSection() {
 
                     <div className="mt-4 h-[3px] w-12 bg-[#FF6F00]" />
 
-                    <p className="mt-5 text-[15px] leading-7 text-black/65">
+                    <p className="mt-4 text-[15px] leading-7 text-black/65">
                       {item.description}
                     </p>
                   </div>
@@ -167,7 +167,7 @@ export default function SeoRoiSection() {
         </div>
 
         {/* Stats Banner */}
-        <div className="mt-12 text-center max-w-[950px] mx-auto bg-[#FFF4EC] rounded-2xl p-6 border border-[#FF6F00]/10">
+        <div className="mt-8 text-center max-w-[950px] mx-auto bg-[#FFF4EC] rounded-2xl p-6 border border-[#FF6F00]/10">
           <p className="text-[15px] leading-8 text-black/75 md:text-[16px] font-medium">
             More than 500,000 leads have been generated for us by our clients ever since our inception back in 2016. In addition to that, our team has designed over 220 websites which are both speedy as well as SEO-friendly. All the figures mentioned above have been verified via data.
           </p>
@@ -175,7 +175,7 @@ export default function SeoRoiSection() {
 
         {/* Part 2: ROI of SEO */}
         <div className="mt-20 border-t border-black/10 pt-16">
-          <div className="grid gap-8 lg:grid-cols-[1fr_minmax(0,1.2fr)] items-start">
+          <div className="grid gap-6 lg:grid-cols-[1fr_minmax(0,1.2fr)] items-start">
             <div>
               <span className="text-xl font-bold uppercase tracking-wider text-[#FF6F00]">
                 THE ROI OF SEO
@@ -183,7 +183,7 @@ export default function SeoRoiSection() {
               <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mt-4 font-bold leading-[1.15] text-[#081B4B]">
                 The ROI of SEO for Spring Hill Florida Businesses
               </h2>
-              <p className="mt-6 text-[15px] leading-8 text-black/70 md:text-[17px]">
+              <p className="mt-5 text-[15px] leading-8 text-black/70 md:text-[17px]">
                 {/* SEO is one of the strongest return-on-investment channels available to Spring Hill, Florida businesses of any size. Unlike channels that require continuous spending to maintain results, SEO builds an owned digital asset that appreciates in value the longer it remains active. */}
               </p>
             </div>

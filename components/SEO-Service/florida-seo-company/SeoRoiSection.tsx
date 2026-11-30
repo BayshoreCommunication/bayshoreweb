@@ -78,7 +78,7 @@ const roiPoints = [
 
 export default function SeoRoiSection() {
   return (
-    <section className="bg-white py-16 md:py-24">
+    <section className="bg-white py-8 md:py-14">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Part 1: Real Results */}
         <div className="text-center">
@@ -112,20 +112,20 @@ export default function SeoRoiSection() {
             <span className="font-bold text-[#081B4B]">VERIFIED PERFORMANCE</span>
           </div>
 
-          <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-8 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
+          <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-6 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
             Real Results for Real{" "}
             <span className="text-[#FF6F00]">Florida Businesses</span>
           </h2>
 
-          <div className="mx-auto mt-6 h-1 w-16 bg-[#FF6F00]" />
+          <div className="mx-auto mt-5 h-1 w-16 bg-[#FF6F00]" />
 
-          <p className="mx-auto mt-8 max-w-[900px] text-[16px] leading-8 text-black/70 md:text-[20px]">
+          <p className="mx-auto mt-6 max-w-[900px] text-[16px] leading-8 text-black/70 md:text-[20px]">
             We measure our success by the tangible growth our clients achieve. These case studies highlight how targeted organic strategies deliver measurable returns.
           </p>
         </div>
 
         {/* Results Cards Grid */}
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {caseStudies.map((item, index) => {
             const Icon = item.icon;
 
@@ -186,7 +186,7 @@ export default function SeoRoiSection() {
                   </div>
                 </div>
 
-                <p className="mt-5 text-[15px] leading-7 text-black/65 flex-grow">
+                <p className="mt-4 text-[15px] leading-7 text-black/65 flex-grow">
                   {item.description}
                 </p>
               </div>
@@ -196,7 +196,7 @@ export default function SeoRoiSection() {
 
         {/* Part 2: ROI of SEO */}
         <div className="mt-20 border-t border-black/10 pt-16">
-          <div className="grid gap-10 lg:grid-cols-[1fr_minmax(0,1.3fr)] items-start">
+          <div className="grid gap-6 lg:grid-cols-[1fr_minmax(0,1.3fr)] items-start">
             <div>
               <span className="text-xl font-bold uppercase tracking-wider text-[#FF6F00]">
                 THE ROI OF SEO
@@ -204,7 +204,7 @@ export default function SeoRoiSection() {
               <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mt-4 font-bold leading-[1.15] text-[#081B4B]">
                 The ROI of SEO for Florida Businesses
               </h2>
-              <p className="mt-6 text-[15px] leading-8 text-black/70 md:text-[17px]">
+              <p className="mt-5 text-[15px] leading-8 text-black/70 md:text-[17px]">
                 SEO transforms search traffic into long-term commercial equity. Explore how targeted organic optimization generates compounding returns for companies across Florida.
               </p>
             </div>

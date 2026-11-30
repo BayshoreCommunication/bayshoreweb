@@ -41,7 +41,7 @@ const aiSearchCards = [
 
 export default function AiSearchSeoSection() {
   return (
-    <section className="bg-[#F8FAFC] py-16 md:py-32">
+    <section className="bg-[#F8FAFC] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Heading */}
         <div className="mx-auto max-w-[900px] text-left md:text-center">
@@ -50,13 +50,13 @@ export default function AiSearchSeoSection() {
             <span className="text-[#FF6F00]">Plant City</span> Florida
             Businesses in 2026
           </h2>
-          <p className="mt-6 text-[16px] leading-8 text-[#081B4B]/70 md:text-[18px]">
+          <p className="mt-5 text-[16px] leading-8 text-[#081B4B]/70 md:text-[18px]">
             Google&apos;s AI Overviews changed structure of search results. Content strategies built in previous years are producing half results they once did.
           </p>
         </div>
 
         {/* Cards */}
-        <div className="mx-auto mt-10 grid max-w-[1120px] grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-12">
+        <div className="mx-auto mt-6 grid max-w-[1120px] grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-12">
           {aiSearchCards.map((card, index) => {
             const Icon = card.Icon;
             const isBottomCard = index >= 3;
@@ -119,7 +119,7 @@ export default function AiSearchSeoSection() {
                       </div>
                     </div>
 
-                    <p className="mx-auto mt-6 max-w-[320px] text-[15px] leading-8 text-black/70 sm:mx-0 md:ml-[96px]">
+                    <p className="mx-auto mt-5 max-w-[320px] text-[15px] leading-8 text-black/70 sm:mx-0 md:ml-[96px]">
                       {card.description}
                     </p>
                   </>
@@ -149,13 +149,13 @@ export default function AiSearchSeoSection() {
                       </div>
                     </div>
 
-                    <h3 className="mt-6 text-[22px] font-bold leading-[1.35] text-[#081B4B]">
+                    <h3 className="mt-5 text-[22px] font-bold leading-[1.35] text-[#081B4B]">
                       {card.title}
                     </h3>
 
-                    <div className="mt-5 h-[3px] w-12 bg-[#FF6F00] md:mx-auto" />
+                    <div className="mt-4 h-[3px] w-12 bg-[#FF6F00] md:mx-auto" />
 
-                    <p className="mt-6 max-w-[300px] text-[15px] leading-8 text-black/70 md:mx-auto">
+                    <p className="mt-5 max-w-[300px] text-[15px] leading-8 text-black/70 md:mx-auto">
                       {card.description}
                     </p>
                   </>

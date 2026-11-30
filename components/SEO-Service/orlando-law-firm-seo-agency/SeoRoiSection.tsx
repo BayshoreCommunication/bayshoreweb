@@ -78,7 +78,7 @@ export default function SeoRoiSection() {
             <span className="font-bold text-[#081B4B]">THE ROI OF SEO</span>
           </div>
 
-          <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-8 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
+          <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mx-auto mt-6 max-w-[1100px] font-bold leading-[1.1] text-[#081B4B]">
             The ROI of SEO for
             <br />
             <span className="text-[#FF6F00]">
@@ -86,15 +86,15 @@ export default function SeoRoiSection() {
             </span>
           </h2>
 
-          <div className="mx-auto mt-6 h-1 w-16 bg-[#FF6F00]" />
+          <div className="mx-auto mt-5 h-1 w-16 bg-[#FF6F00]" />
 
-          <p className="mx-auto mt-8 max-w-[900px] text-[16px] leading-8 text-black/60 md:text-[20px]">
+          <p className="mx-auto mt-6 max-w-[900px] text-[16px] leading-8 text-black/60 md:text-[20px]">
             The return on investment of SEO can increase higher with single high value case. Optimization of search engines for your Orlando law firm is worth an investment in competitive market.
           </p>
         </div>
 
         {/* Cards */}
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
           {roiCards.map((item, index) => {
             const Icon = item.icon;
 
@@ -156,7 +156,7 @@ export default function SeoRoiSection() {
 
                     <div className="mt-4 h-[3px] w-12 bg-[#FF6F00]" />
 
-                    <p className="mt-5 text-[15px] leading-8 text-black/65">
+                    <p className="mt-4 text-[15px] leading-8 text-black/65">
                       {item.description}
                     </p>
                   </div>

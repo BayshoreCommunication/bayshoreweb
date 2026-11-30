@@ -59,7 +59,7 @@ const features = [
 
 export default function WhyChooseBayshore() {
   return (
-    <section className="relative overflow-hidden bg-white py-6 md:pt-32 md:pb-0">
+    <section className="relative overflow-hidden bg-white py-6 md:pt-20 md:pb-0">
       {/* Background */}
       <div className="absolute inset-x-0 top-0 h-[660px] md:h-[760px]">
         <Image
@@ -75,7 +75,7 @@ export default function WhyChooseBayshore() {
 
       <div className="relative z-10 mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Top Content */}
-        <div className="grid gap-10 lg:grid-cols-[520px_1fr] lg:items-center">
+        <div className="grid gap-6 lg:grid-cols-[520px_1fr] lg:items-center">
           {/* Left */}
           <div>
             <span className="text-xl font-bold uppercase tracking-wider text-[#FF6F00]">
@@ -88,9 +88,9 @@ export default function WhyChooseBayshore() {
               Communication
             </h2>
 
-            <div className="mt-8 h-1 w-16 bg-[#FF6F00]" />
+            <div className="mt-6 h-1 w-16 bg-[#FF6F00]" />
 
-            <div className="mt-8 space-y-6 text-[15px] leading-8 text-black/75 md:text-[18px]">
+            <div className="mt-6 space-y-4 text-[15px] leading-8 text-black/75 md:text-[18px]">
               <p>
                 Selecting the right SEO partner for your Tampa dental practice determines whether the investment pays off or disappears.
               </p>
@@ -105,7 +105,7 @@ export default function WhyChooseBayshore() {
         </div>
 
         {/* Slider */}
-        <div className="mt-12 md:mt-16">
+        <div className="mt-8 md:mt-10">
           <Swiper
             modules={[Pagination, Navigation, Autoplay]}
             autoplay={{
@@ -185,7 +185,7 @@ export default function WhyChooseBayshore() {
                       />
                     </div>
 
-                    <h3 className="mt-5 text-[24px] font-bold leading-[1.3] text-[#081B4B]">
+                    <h3 className="mt-4 text-[24px] font-bold leading-[1.3] text-[#081B4B]">
                       {item.title}
                     </h3>
 

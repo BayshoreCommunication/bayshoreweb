@@ -55,7 +55,7 @@ const cards = [
 
 export default function WhyLosingCustomers() {
   return (
-    <section className="bg-[#FAFAFA] py-16 md:py-32">
+    <section className="bg-[#FAFAFA] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Heading */}
         <div className="max-w-[820px]">
@@ -66,13 +66,13 @@ export default function WhyLosingCustomers() {
             <br />
             <span className="text-[#FF6F00]">Without SEO</span>
           </h2>
-          <p className="mt-6 text-[16px] leading-8 text-black/70 md:text-[18px]">
+          <p className="mt-5 text-[16px] leading-8 text-black/70 md:text-[18px]">
             Plant City&apos;s local economy keeps growing across healthcare, legal services, retail and financial sectors. Businesses without investing in a Plant City SEO company are facing hardship to captivate target customers.
           </p>
         </div>
 
         {/* Cards */}
-        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {cards.map((card) => (
             <div
               key={card.number}
@@ -115,12 +115,12 @@ export default function WhyLosingCustomers() {
               </div>
 
               {/* Title */}
-              <h3 className="mt-8 text-[24px] font-bold leading-[1.25] text-black">
+              <h3 className="mt-6 text-[24px] font-bold leading-[1.25] text-black">
                 {card.title}
               </h3>
 
               {/* Description */}
-              <p className="mt-6 text-[16px] leading-8 text-black/70">
+              <p className="mt-5 text-[16px] leading-8 text-black/70">
                 {card.description}
               </p>
 

@@ -35,7 +35,7 @@ const seoSteps = [
 
 export default function SeoCustomerJourney() {
   return (
-    <section className="bg-[#FFFFFF] py-16 md:py-32">
+    <section className="bg-[#FFFFFF] py-8 md:py-16">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         {/* Header */}
         <div className="mx-auto max-w-[900px] text-center">
@@ -44,13 +44,13 @@ export default function SeoCustomerJourney() {
             <span className="text-[#FF6F00]">Paying Customers</span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-[900px] text-[15px] leading-7 text-black/70 md:text-[18px] md:leading-8">
+          <p className="mx-auto mt-5 max-w-[900px] text-[15px] leading-7 text-black/70 md:text-[18px] md:leading-8">
             Search engine optimization does more than increase traffic. It builds a reliable system for capturing high-intent prospects and guiding them toward a sale.
           </p>
         </div>
 
         {/* Cards */}
-        <div className="mt-12 md:mt-24 grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div className="mt-8 md:mt-14 grid grid-cols-1 gap-6 lg:grid-cols-2">
           {seoSteps.map((step) => (
             <div
               key={step.number}
@@ -78,7 +78,7 @@ export default function SeoCustomerJourney() {
               <div
                 className="
                   relative
-                  h-[280px]
+                  h-[170px] md:h-[280px]
                   w-full
                   md:h-[250px]
                   md:w-[250px]
@@ -140,7 +140,7 @@ export default function SeoCustomerJourney() {
                   </h3>
                 </div>
 
-                <p className="mt-5 text-[15px] leading-7 text-black/70 md:text-[16px] md:leading-8">
+                <p className="mt-4 text-[15px] leading-7 text-black/70 md:text-[16px] md:leading-8">
                   {step.description}
                 </p>
                 {(() => {

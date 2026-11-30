@@ -64,7 +64,7 @@ export default function SeoFaqSection() {
   const [openFaq, setOpenFaq] = useState<number>(-1);
 
   return (
-    <section className="pt-4 pb-12 md:pt-10 md:pb-20">
+    <section className="pt-4 pb-12 md:pt-10 md:pb-12">
       <div className="mx-auto max-w-[1620px] px-8 md:px-8">
         <div
           className="
@@ -100,20 +100,20 @@ export default function SeoFaqSection() {
               <span className="font-semibold text-[#FF6F00]">FAQ</span>
             </div>
 
-            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mt-6 font-bold leading-[1.08] text-black">
+            <h2 className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] mt-5 font-bold leading-[1.08] text-black">
               Florida Law Firm SEO
               <br />
               <span className="text-[#FF6F00]">Frequently Asked Questions</span>
             </h2>
 
-            <p className="mx-auto mt-6 max-w-[700px] text-[16px] leading-8 text-black/70 md:text-[20px]">
+            <p className="mx-auto mt-5 max-w-[700px] text-[16px] leading-8 text-black/70 md:text-[20px]">
               Get clear answers to the most common SEO questions from Florida
               law firm owners and attorneys.
             </p>
           </div>
 
           {/* FAQ List */}
-          <div className="mx-auto mt-8 max-w-[1200px] space-y-4 md:mt-10 md:space-y-5">
+          <div className="mx-auto mt-6 max-w-[1200px] space-y-4 md:mt-10 md:space-y-5">
             {faqs.map((faq, index) => {
               const isOpen = openFaq === index;
 
