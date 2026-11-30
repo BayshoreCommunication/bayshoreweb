@@ -14,7 +14,7 @@ const ConnectHeroSection = () => {
       {/* ================= HERO ================= */}
       <div className="relative w-full flex items-center justify-center min-h-[70vh] h-full">
         <Image
-          src="/connect/hero-bg.png"
+          src="/connect/hero-bg.webp"
           alt="Hero BG"
           fill
           priority

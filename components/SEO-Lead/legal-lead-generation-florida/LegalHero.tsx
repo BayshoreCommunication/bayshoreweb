@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, TrendingUp, ArrowDown, Users, Target, Phone } from "lucide-react";
 
-export const HERO_BACKGROUND_IMAGE = "/assets/seo-lead/hero-bg.png";
+export const HERO_BACKGROUND_IMAGE = "/assets/seo-lead/hero-bg.webp";
 
 function AnimatedCounter({
   value,

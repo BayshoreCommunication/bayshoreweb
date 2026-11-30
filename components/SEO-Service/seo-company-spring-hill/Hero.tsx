@@ -50,7 +50,7 @@ export default function Hero() {
       {/* Background */}
       <div className="absolute inset-0">
         <Image
-          src="/seo-company-wesley-chapel/hero-bg.png"
+          src="/seo-company-wesley-chapel/hero-bg.webp"
           alt="SEO Company Spring Hill"
           fill
           priority

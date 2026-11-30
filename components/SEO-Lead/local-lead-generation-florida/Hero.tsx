@@ -15,12 +15,12 @@ import {
 /**
  * =============================================================================
  * BACKGROUND IMAGE PATH
- * The user-provided background image from /public/assets/seo-lead/hero-bg.png
+ * The user-provided background image from /public/assets/seo-lead/hero-bg.webp
  * Contains the exact composition: white left, orange arc, courthouse columns,
  * and bronze Lady Justice on the right side.
  * =============================================================================
  */
-export const HERO_BACKGROUND_IMAGE = "/assets/seo-lead/hero-bg.png";
+export const HERO_BACKGROUND_IMAGE = "/assets/seo-lead/hero-bg.webp";
 
 // High-performance animated number counter with smooth exponential ease-out
 function AnimatedCounter({
@@ -92,7 +92,7 @@ export default function Hero({ bgImage = HERO_BACKGROUND_IMAGE }: HeroProps) {
     <section className="relative w-full overflow-hidden bg-white text-[#0A192F] flex items-center">
       {/* =========================================================================
           BACKGROUND IMAGE LAYER
-          Renders user-provided /assets/seo-lead/hero-bg.png
+          Renders user-provided /assets/seo-lead/hero-bg.webp
           - Multi-stop gradient shield keeps 100% pure solid white behind all left text content
           - Gracefully transitions to transparent to showcase the courthouse columns & Lady Justice
           ========================================================================= */}

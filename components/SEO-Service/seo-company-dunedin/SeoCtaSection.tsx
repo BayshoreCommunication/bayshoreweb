@@ -8,7 +8,7 @@ export default function SeoCtaSection() {
         <div className="relative overflow-hidden">
           {/* Background Image */}
           <Image
-            src="/seo-company-wesley-chapel/cta-bg.png"
+            src="/seo-company-wesley-chapel/cta-bg.webp"
             alt="SEO CTA Background"
             fill
             className="object-cover"

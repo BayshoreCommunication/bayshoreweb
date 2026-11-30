@@ -59,7 +59,7 @@ export default function ContactSection() {
           left-0
           h-[72%]
           w-full
-          bg-[url('/seo-company-wesley-chapel/why-choose-bg.png')]
+          bg-[url('/seo-company-wesley-chapel/why-choose-bg.webp')]
           bg-cover
           bg-left-bottom
           opacity-[0.08]
