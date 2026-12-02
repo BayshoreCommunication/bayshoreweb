@@ -1,11 +1,13 @@
 
 import ReferClient from '@/components/unique/refer-client/ReferClient';
+import { NOINDEX_ROBOTS } from "@/config/noindexRoutes";
+import { Metadata } from "next";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Refer-Bayshore Communication",
-  name: "description",
   description:
     "Refer a client to Bayshore Communication and get rewarded. Fill out a form and we will do the rest. Don’t miss this chance. Refer now.",
+  robots: NOINDEX_ROBOTS,
 };
 
 

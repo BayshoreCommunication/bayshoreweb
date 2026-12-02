@@ -1,4 +1,5 @@
 import SectionLayout from "@/components/universal/SectionLayout";
+import { NOINDEX_ROBOTS } from "@/config/noindexRoutes";
 import { Metadata } from "next";
 import React from "react";
 import { Example } from "@/components/unique/faq/FaqAcc";
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
   title: "Career - Bayshore Communication",
   description:
     "Looking for an opportunity to show your skills, talent, and work with professionals who share your vision and values? Check out our career page. Apply now and become part of our family.",
+  robots: NOINDEX_ROBOTS,
 };
 
 // Define the structure of the job data

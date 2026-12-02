@@ -1,3 +1,12 @@
+import { NOINDEX_ROBOTS } from "@/config/noindexRoutes";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "Printing & Package Services | Bayshore Communication",
+    description: "Explore our range of professional printing and packaging services.",
+    robots: NOINDEX_ROBOTS,
+};
+
 export default function ServicesPage() {
     return (
         <div className="min-h-screen bg-white">

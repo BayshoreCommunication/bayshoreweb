@@ -1,8 +1,17 @@
 import ColFlex from "@/components/universal/ColFlex";
 import SectionHeader from "@/components/universal/SectionHeader";
 import SectionLayout from "@/components/universal/SectionLayout";
+import { NOINDEX_ROBOTS } from "@/config/noindexRoutes";
+import { Metadata } from "next";
 import Image from "next/image";
 import React from "react";
+
+export const metadata: Metadata = {
+  title: "Industries We Serve - Bayshore Communication",
+  description:
+    "Explore the industries Bayshore Communication serves with tailored digital marketing and growth solutions.",
+  robots: NOINDEX_ROBOTS,
+};
 
 const page = () => {
   return (

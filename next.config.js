@@ -1,4 +1,46 @@
 /** @type {import('next').NextConfig} */
+const NOINDEX_ROUTES = [
+  "/career",
+  "/faq",
+  "/industries-we-serve",
+  "/refer-client",
+  "/printing-package/services",
+  "/printing-package/services/business-card-printing",
+  "/printing-package/services/letterhead-envelope-printing",
+  "/printing-package/services/custom-invoice-books-receipt-books",
+  "/printing-package/services/notepads-with-branding",
+  "/printing-package/services/flyers-brochures",
+  "/printing-package/services/postcards",
+  "/printing-package/services/door-hangers",
+  "/printing-package/services/sales-sheets",
+  "/printing-package/services/custom-labels-stickers",
+  "/printing-package/services/packaging-inserts-thank-you-cards",
+  "/printing-package/services/hang-tags",
+  "/printing-package/services/branded-shopping-bags",
+  "/printing-package/services/event-banners",
+  "/printing-package/services/step-repeat-backdrops",
+  "/printing-package/services/table-covers-tents",
+  "/printing-package/services/custom-tickets-badges-wristbands",
+  "/printing-package/services/yard-signs",
+  "/printing-package/services/storefront-window-decals",
+  "/printing-package/services/a-frame-sidewalk-signs",
+  "/printing-package/services/open-house-signs",
+  "/printing-package/services/for-sale-signs",
+  "/printing-package/services/property-info-flyers",
+  "/printing-package/services/custom-key-hand-off-boxes",
+  "/printing-package/services/appointment-cards",
+  "/printing-package/services/prescription-pads",
+  "/printing-package/services/consent-forms-intake-forms",
+  "/printing-package/services/client-welcome-folders",
+  "/printing-package/services/invitation-cards",
+  "/printing-package/services/save-the-date-cards",
+  "/printing-package/services/menus-programs-table-numbers",
+  "/printing-package/services/custom-thank-you-cards",
+  "/printing-package/services/personalized-journals-planners",
+  "/printing-package/services/custom-calendars",
+  "/printing-package/services/greeting-cards",
+];
+
 const nextConfig = {
   env: {
     NEXT_PUBLIC_APP_URL: process.env.NEXT_PUBLIC_APP_URL,
@@ -64,6 +106,20 @@ const nextConfig = {
         // hostname: "**",
       },
     ],
+  },
+
+  async headers() {
+    const noIndexHeader = [
+      {
+        key: "X-Robots-Tag",
+        value: "noindex, nofollow",
+      },
+    ];
+
+    return NOINDEX_ROUTES.map((source) => ({
+      source,
+      headers: noIndexHeader,
+    }));
   },
 };
 

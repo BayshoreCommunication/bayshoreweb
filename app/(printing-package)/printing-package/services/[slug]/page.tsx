@@ -6,33 +6,42 @@ import { Phone, Star, CheckCircle, Shield, Truck, Clock } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import {} from "@/config/data";
+import { NOINDEX_ROBOTS, isNoIndexPath } from "@/config/noindexRoutes";
 import { getServiceBySlug } from "@/components/printing&package/lib/serviceData";
+import { Metadata } from "next";
 
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ slug: string }>;
-}) {
+}): Promise<Metadata> {
   const { slug } = await params;
   const currentProduct = getServiceBySlug(slug);
+  const routePath = `/printing-package/services/${slug}`;
+  const shouldNoIndex = isNoIndexPath(routePath);
 
   if (!currentProduct) {
     return {
       title: "Service Not Found",
+      robots: NOINDEX_ROBOTS,
     };
   }
 
   return {
     title: `${currentProduct.title} | Bayshore Communication`,
     description: currentProduct.description,
-    alternates: {
-      canonical: `/printing-package/services/${slug}`,
-    },
+    ...(shouldNoIndex
+      ? { robots: NOINDEX_ROBOTS }
+      : {
+          alternates: {
+            canonical: routePath,
+          },
+        }),
     openGraph: {
       title: `${currentProduct.title} | Bayshore Communication`,
       description: currentProduct.description,
       images: currentProduct.image ? [currentProduct.image] : [],
-      url: `https://www.bayshorecommunication.com/printing-package/services/${slug}`,
+      url: `https://www.bayshorecommunication.com${routePath}`,
       type: "website",
     },
   };

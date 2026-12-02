@@ -5,6 +5,7 @@ import { headers } from "next/headers";
 import { services } from "@/components/unique/services/Service";
 import { serviceCategories } from "@/config/data";
 import { caseindv } from "@/config/caseStudies";
+import { isNoIndexPath } from "@/config/noindexRoutes";
 import { staticBlogs } from "@/components/static-blogs";
 import GetAllBlogData from "@/lib/GetAllBlogData";
 
@@ -52,22 +53,17 @@ const FALLBACK_STATIC_PAGES = [
   "",
   "/about-us",
   "/blog",
-  "/career",
   "/case-studies",
   "/company-profile",
   "/contact",
   "/corporate-photoshoot",
   "/customize-plan",
-  "/faq",
   "/growth-plan",
-  "/industries-we-serve",
   "/marketing-perspectives-form",
   "/our-services",
   "/privacy-policy",
-  "/refer-client",
   "/terms-conditions",
   "/printing-package",
-  "/printing-package/services",
   "/business-growth",
   "/business-idea",
   "/connect",
@@ -281,14 +277,14 @@ export default async function Sitemap(): Promise<SitemapEntry[]> {
   headers();
 
   // 1. Auto-discovered App Router Static Pages
-  const staticPageUrls: SitemapEntry[] = discoverStaticAppRoutes().map(
-    ({ route }) => ({
+  const staticPageUrls: SitemapEntry[] = discoverStaticAppRoutes()
+    .filter(({ route }) => !isNoIndexPath(route))
+    .map(({ route }) => ({
       url: normalizeUrl(route),
       lastModified: DEPLOY_DATE,
       changeFrequency: "weekly",
       priority: route === "" ? 1.0 : 0.8,
-    })
-  );
+    }));
 
   // 2. Dynamic Services (/our-services/[service])
   const serviceUrls: SitemapEntry[] = (services || [])
@@ -315,12 +311,15 @@ export default async function Sitemap(): Promise<SitemapEntry[]> {
             typeof item.slug === "string" &&
             item.slug.trim() !== ""
           ) {
-            printingPackageUrls.push({
-              url: normalizeUrl(`/printing-package/services/${item.slug}`),
-              lastModified: DEPLOY_DATE,
-              changeFrequency: "weekly",
-              priority: 0.6,
-            });
+            const routePath = `/printing-package/services/${item.slug}`;
+            if (!isNoIndexPath(routePath)) {
+              printingPackageUrls.push({
+                url: normalizeUrl(routePath),
+                lastModified: DEPLOY_DATE,
+                changeFrequency: "weekly",
+                priority: 0.6,
+              });
+            }
           }
         }
       }
@@ -394,6 +393,7 @@ export default async function Sitemap(): Promise<SitemapEntry[]> {
 
   const uniqueUrlsMap = new Map<string, SitemapEntry>();
   for (const entry of allEntries) {
+    if (isNoIndexPath(entry.url)) continue;
     uniqueUrlsMap.set(entry.url, entry);
   }
 

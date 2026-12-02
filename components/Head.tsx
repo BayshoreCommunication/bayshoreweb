@@ -1,7 +1,8 @@
 "use client";
+import { isNoIndexPath } from "@/config/noindexRoutes";
 import { usePathname } from "next/navigation";
-import React from "react";
 import Script from "next/script";
+import React from "react";
 
 const PRODUCTION_URL = "https://www.bayshorecommunication.com";
 
@@ -26,6 +27,7 @@ const Head = () => {
 
   const url = pathname === "/" ? "" : pathname;
   const canonicalBaseUrl = getCanonicalBaseUrl();
+  const skipCanonical = isNoIndexPath(pathname);
 
   return (
     <>
@@ -38,7 +40,9 @@ const Head = () => {
            })(window,document,'script','dataLayer','GTM-NN7P643');
         `}
       </Script>
-      <link rel="canonical" href={`${canonicalBaseUrl}${url}`} />
+      {!skipCanonical && (
+        <link rel="canonical" href={`${canonicalBaseUrl}${url}`} />
+      )}
       <meta
         name="google-site-verification"
         content="4D7c8Md6e4LutBgarRA2BWlVkh_7gW1XdRGya8bW1-g"
