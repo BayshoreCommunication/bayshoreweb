@@ -76,8 +76,12 @@ import HowMuchDoesSeoCostForASmallBusinessInFloridaIn2026Blog, {
 import WhyDigitalMarketingIsImportantForSmallBusinessesBlog, {
   whyDigitalMarketingIsImportantForSmallBusinessesBlog,
 } from "./blogs/why-digital-marketing-is-important-for-small-businesses";
+import WhatAreDigitalMarketingServicesBlog, {
+  whatAreDigitalMarketingServicesBlog,
+} from "./blogs/what-are-digital-marketing-services";
 
 export const staticBlogs = [
+  whatAreDigitalMarketingServicesBlog,
   whyDigitalMarketingIsImportantForSmallBusinessesBlog,
   howMuchDoesSeoCostForASmallBusinessInFloridaIn2026Blog,
   whySeoIsImportantForBusinessBlog,
@@ -110,6 +114,8 @@ export const getStaticBlogBySlug = (slug: string) =>
   staticBlogs.find((blog) => blog.slug === slug);
 
 export const staticBlogComponents = {
+  [whatAreDigitalMarketingServicesBlog.slug]:
+    WhatAreDigitalMarketingServicesBlog,
   [whyDigitalMarketingIsImportantForSmallBusinessesBlog.slug]:
     WhyDigitalMarketingIsImportantForSmallBusinessesBlog,
   [howMuchDoesSeoCostForASmallBusinessInFloridaIn2026Blog.slug]:
