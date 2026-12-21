@@ -79,8 +79,12 @@ import WhyDigitalMarketingIsImportantForSmallBusinessesBlog, {
 import WhatAreDigitalMarketingServicesBlog, {
   whatAreDigitalMarketingServicesBlog,
 } from "./blogs/what-are-digital-marketing-services";
+import WhatAreTheBenefitsOfDigitalMarketingServicesBlog, {
+  whatAreTheBenefitsOfDigitalMarketingServicesBlog,
+} from "./blogs/what-are-the-benefits-of-digital-marketing-services";
 
 export const staticBlogs = [
+  whatAreTheBenefitsOfDigitalMarketingServicesBlog,
   whatAreDigitalMarketingServicesBlog,
   whyDigitalMarketingIsImportantForSmallBusinessesBlog,
   howMuchDoesSeoCostForASmallBusinessInFloridaIn2026Blog,
@@ -114,6 +118,8 @@ export const getStaticBlogBySlug = (slug: string) =>
   staticBlogs.find((blog) => blog.slug === slug);
 
 export const staticBlogComponents = {
+  [whatAreTheBenefitsOfDigitalMarketingServicesBlog.slug]:
+    WhatAreTheBenefitsOfDigitalMarketingServicesBlog,
   [whatAreDigitalMarketingServicesBlog.slug]:
     WhatAreDigitalMarketingServicesBlog,
   [whyDigitalMarketingIsImportantForSmallBusinessesBlog.slug]:
