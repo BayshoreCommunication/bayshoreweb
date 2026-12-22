@@ -16,9 +16,9 @@ module.exports = withMT({
         footerColor: "#F4F4F4",
       },
       fontFamily: {
-        playfair: ["'Playfair Display'", "Georgia", "serif"],
-        instrument: ["'Instrument Sans'", "sans-serif"],
-        inter: ["'Inter'", "sans-serif"],
+        playfair: ["var(--font-playfair)", "'Playfair Display'", "Georgia", "serif"],
+        instrument: ["var(--font-instrument)", "'Instrument Sans'", "sans-serif"],
+        inter: ["var(--font-inter)", "'Inter'", "sans-serif"],
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",

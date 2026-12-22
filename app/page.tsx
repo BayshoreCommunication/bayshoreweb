@@ -1,22 +1,34 @@
+import dynamic from "next/dynamic";
 import Reveal from "@/components/motion/Reveal";
-import { AnimationHomeTabBar } from "@/components/unique/Home/AnimationHomeTabBar";
 import HeroScrollImage from "@/components/unique/Home/HeroScrollImage";
-import HomeLogoLoop from "@/components/unique/Home/HomeLogoLoop";
 import HomeServiceCard from "@/components/unique/Home/HomeServiceCard";
-import Progress from "@/components/unique/Home/Progress";
-import HomeTabBar from "@/components/unique/HomeTabBar";
 
-import AboutUs from "@/components/universal/AboutUs";
 import Boost from "@/components/universal/Boost";
 import Footer from "@/components/universal/Footer";
 import HeroLeft from "@/components/universal/HeroLeft";
-import Info from "@/components/universal/Info";
 import Navbar from "@/components/universal/Navbar";
-import Results from "@/components/universal/Results";   
 import SectionHeader from "@/components/universal/SectionHeader";
 import SectionLayout from "@/components/universal/SectionLayout";
 import { Metadata } from "next";
 import Image from "next/image";
+
+const HomeLogoLoop = dynamic(
+  () => import("@/components/unique/Home/HomeLogoLoop"),
+  { ssr: true }
+);
+const AnimationHomeTabBar = dynamic(
+  () => import("@/components/unique/Home/AnimationHomeTabBar"),
+  { ssr: true }
+);
+const Progress = dynamic(() => import("@/components/unique/Home/Progress"), {
+  ssr: true,
+});
+const Info = dynamic(() => import("@/components/universal/Info"), {
+  ssr: true,
+});
+const Results = dynamic(() => import("@/components/universal/Results"), {
+  ssr: true,
+});
 
 export const metadata: Metadata = {
   title:
@@ -50,16 +62,7 @@ const Page = () => {
           </div>
           <div className="px-[2rem] sm:px-[6rem] md:px-0">
             <div>
-              <Reveal>
-                {/* <Image
-                  src='/assets/demo.svg'
-                  alt='marketing'
-                  width={800}
-                  height={800}
-                  className='w-full h-auto'
-                /> */}
-                <HeroScrollImage />
-              </Reveal>
+              <HeroScrollImage />
             </div>
           </div>
         </div>
@@ -397,6 +400,7 @@ const LogosM = ({ el }: any) => {
             alt={el.alt}
             width={600}
             height={600}
+            loading="lazy"
             className="w-[35%] sm:w-[35%] h-auto hover:animate-bounce"
           />
           <div className="flex flex-col mt-6 leading-normal sm:pl-4 md:mt-0">

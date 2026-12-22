@@ -1,52 +1,20 @@
-"use client";
-import React, { useEffect, useState } from "react";
+import React from "react";
 import SectionLayout from "./SectionLayout";
-import { AiOutlineRight } from "react-icons/ai";
 import HomeHeroCard from "../unique/Home/HomeHeroCard";
 import Image from "next/image";
-import ProposalBtn from "./ProposalBtn";
 import Reveal from "../motion/Reveal";
 
 interface boostInfo {
   heading: string;
   btnText: string;
 }
-const Boost: React.FC<boostInfo> = ({ heading, btnText }) => {
-  const [inputValue, setInputValue] = useState("");
-
-  const handleInputChange = (event: {
-    target: { value: React.SetStateAction<string> };
-  }) => {
-    setInputValue(event.target.value);
-  };
-  useEffect(() => {
-    // Perform localStorage action
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    // const inputValue: string | null = localStorage.getItem("email");
-    // if (inputValue) {
-    //   setItem(inputValue);
-    // }
-  }, []);
-
+const Boost: React.FC<boostInfo> = ({ heading }) => {
   return (
     <SectionLayout bg="bg-[#F4F4F4]">
       <Reveal>
         <h2 className="heading-secondary !text-center">{heading}</h2>
       </Reveal>
 
-      {/* <form
-        className="flex md:items-center gap-8 md:gap-12 mt-[4rem] max-w-[100rem] mx-auto flex-col md:flex-row "
-        // onSubmit={sendEmail}
-      >
-        <input
-          className="rounded-[10px] outline-none text-small py-4 px-4 md:py-6 md:px-8 flex-1"
-          type="text"
-          placeholder="Enter your email"
-          onChange={handleInputChange}
-          value={inputValue}
-        />
-        <ProposalBtn />
-      </form> */}
       <Reveal>
         <div className="mt-20 grid grid-cols-1 md:grid-cols-2  lg:grid-cols-4 gap-12 px-[4rem] sm:px-[15rem]  md:px-[10rem] lg:px-0">
           <HomeHeroCard
@@ -77,9 +45,10 @@ const Boost: React.FC<boostInfo> = ({ heading, btnText }) => {
               <div className="flex mt-8 gap-6 items-center justify-center">
                 <Image
                   src="/assets/salman-n.png"
-                  alt="salman"
+                  alt="Salman H Saikote"
                   width={150}
                   height={150}
+                  loading="lazy"
                   className="w-[57px] h-[57px] rounded-full border-[2px] border-[#207DE9]"
                 />
                 <div>

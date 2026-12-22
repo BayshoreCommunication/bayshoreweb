@@ -1,45 +1,47 @@
 "use client";
-import React, { useEffect, useRef } from "react";
-import { motion, useInView, useAnimation } from "framer-motion";
+import React, { useEffect, useRef, useState } from "react";
 
 interface Props {
   children: JSX.Element;
   width?: "fit-content" | "100%";
 }
 
-const Reveal = ({ children, width = "fit-content" }: Props) => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true });
-  const mainControls = useAnimation();
+const Reveal = ({ children }: Props) => {
+  const ref = useRef<HTMLDivElement>(null);
+  const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
-    if (isInView) {
-      mainControls.start("visible");
+    const el = ref.current;
+    if (!el) return;
+
+    if (typeof IntersectionObserver === "undefined") {
+      setIsVisible(true);
+      return;
     }
-  }, [isInView, mainControls]);
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "0px 0px -40px 0px", threshold: 0.05 }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   return (
-    <div
-      ref={ref}
-      style={
-        {
-          // position: "relative",
-          // width,
-          // overflow: "hidden",
-        }
-      }
-    >
-      <motion.div
-        variants={{
-          hidden: { opacity: 0, y: 75 },
-          visible: { opacity: 1, y: 0 },
-        }}
-        initial="hidden"
-        animate={mainControls}
-        transition={{ duration: 0.5, Idelay: 0.25 }}
+    <div ref={ref}>
+      <div
+        className={`transition-all duration-500 ease-out will-change-transform ${
+          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+        }`}
       >
         {children}
-      </motion.div>
+      </div>
     </div>
   );
 };

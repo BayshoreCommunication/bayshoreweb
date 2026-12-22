@@ -48,6 +48,8 @@ const nextConfig = {
   },
 
   distDir: process.env.NEXT_DIST_DIR || ".next",
+  compress: true,
+  poweredByHeader: false,
 
   // Workaround for V8 invalid size error on Windows/Node 20 with Next 13.x
   // Disable SWC minify to avoid build crash
@@ -116,10 +118,23 @@ const nextConfig = {
       },
     ];
 
-    return NOINDEX_ROUTES.map((source) => ({
-      source,
-      headers: noIndexHeader,
-    }));
+    const longCacheHeader = [
+      {
+        key: "Cache-Control",
+        value: "public, max-age=31536000, immutable",
+      },
+    ];
+
+    return [
+      {
+        source: "/assets/:path*",
+        headers: longCacheHeader,
+      },
+      ...NOINDEX_ROUTES.map((source) => ({
+        source,
+        headers: noIndexHeader,
+      })),
+    ];
   },
 };
 

@@ -13,9 +13,10 @@ const Info = () => {
             <div className="flex flex-wrap sm:flex-nowrap items-center justify-center gap-8 ">
               <Image
                 src="/assets/ArjoNeel.png"
-                alt="salman"
+                alt="Arjo Neel"
                 width={150}
                 height={150}
+                loading="lazy"
                 className="w-[11rem]  h-[11rem] rounded-full border-[5px] border-[#fff]"
               />
               <div>

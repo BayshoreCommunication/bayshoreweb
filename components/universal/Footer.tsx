@@ -138,8 +138,8 @@ const Footer = () => {
                 alt="bayshore-logo"
                 width={366}
                 height={106}
+                loading="lazy"
                 className="w-[185px] h-auto mb-6"
-                priority
               />
             </div>
             <p className="text-small  leading-[1.3] px-[2vw]  sm:px-0 ">
@@ -181,22 +181,33 @@ const Footer = () => {
               <Link
                 href={"https://www.facebook.com/bayshorecommunication"}
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Bayshore Communication on Facebook"
               >
                 <BsFacebook className=" w-[2rem] lg:w-[2.45rem] h-auto  hover:text-[#3b5998] " />
               </Link>
               <Link
                 href={"https://www.instagram.com/bayshorecommunication"}
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Bayshore Communication on Instagram"
               >
                 <AiFillInstagram className="w-[2.6rem] lg:w-[2.9rem] h-auto hover:text-[#bb3380]" />
               </Link>
               <Link
                 href={"https://www.linkedin.com/company/bayshore-communication"}
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Bayshore Communication on LinkedIn"
               >
                 <BsLinkedin className="w-[2rem] lg:w-[2.4rem] h-auto hover:text-[#007bb6]" />
               </Link>
-              <Link href={"https://twitter.com/BayshoreCom"} target="_blank">
+              <Link
+                href={"https://twitter.com/BayshoreCom"}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Bayshore Communication on Twitter"
+              >
                 <AiFillTwitterCircle className="w-[2.6rem] lg:w-[2.8rem] h-auto hover:text-[#00aced] hover:fill-blue-500   " />
               </Link>
               <Link
@@ -204,12 +215,16 @@ const Footer = () => {
                   "https://www.youtube.com/channel/UCAaI96cOP7GGpYhEOPFhu8w"
                 }
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Bayshore Communication on YouTube"
               >
                 <SiYoutubemusic className="w-[2.5rem] lg:w-[2.5rem] h-auto hover:text-[#FF0000]" />
               </Link>
               <Link
                 href={"https://www.behance.net/bayshorcommuni"}
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Bayshore Communication on Behance"
               >
                 <IoLogoBehance className="w-[3rem] lg:w-[3rem] h-auto hover:text-[#003ECB]" />
               </Link>

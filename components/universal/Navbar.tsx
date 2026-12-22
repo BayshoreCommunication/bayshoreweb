@@ -1,16 +1,14 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-// import component 👇
-import Drawer from "react-modern-drawer";
-
-//import styles 👇
-import "react-modern-drawer/dist/index.css";
 import { RxHamburgerMenu } from "react-icons/rx";
 import { GrFormClose } from "react-icons/gr";
 import { useEffect, useState } from "react";
+
+const Drawer = dynamic(() => import("./MobileDrawer"), { ssr: false });
 
 let linksO: {
   title: string;
@@ -32,7 +30,9 @@ const Navbar = () => {
   const splitPath = `/${pathname.split("/")[1]}`;
 
   const [isOpen, setIsOpen] = useState(false);
+  const [drawerMounted, setDrawerMounted] = useState(false);
   const toggleDrawer = () => {
+    setDrawerMounted(true);
     setIsOpen((prevState: boolean) => {
       const nextState = !prevState;
       if (typeof document !== "undefined") {
@@ -72,55 +72,65 @@ const Navbar = () => {
             priority
           />
         </Link>
-        <button onClick={toggleDrawer}>
+        <button
+          type="button"
+          onClick={toggleDrawer}
+          aria-label="Open navigation menu"
+          aria-expanded={isOpen}
+        >
           <RxHamburgerMenu />
         </button>
       </nav>
-      <Drawer
-        open={isOpen}
-        onClose={toggleDrawer}
-        direction="right"
-        size={`75vw`}
-      >
-        <nav className=" px-[2rem] flex flex-col gap-12 py-[1.8rem] relative">
-          <div className="flex justify-between items-center">
-            <Link href="/">
-              <Image
-                src="/assets/bayshore-logo.svg"
-                alt="bayshore-logo"
-                width={400}
-                height={150}
-                className="w-[14rem] md:w-[16rem] h-auto "
-                priority
-              />
-            </Link>
-            <button onClick={toggleDrawer}>
-              <GrFormClose size={30} className=" h-[20px]" />
-            </button>
-          </div>
+      {drawerMounted && (
+        <Drawer
+          open={isOpen}
+          onClose={toggleDrawer}
+          direction="right"
+          size={`75vw`}
+        >
+          <nav className=" px-[2rem] flex flex-col gap-12 py-[1.8rem] relative">
+            <div className="flex justify-between items-center">
+              <Link href="/">
+                <Image
+                  src="/assets/bayshore-logo.svg"
+                  alt="bayshore-logo"
+                  width={400}
+                  height={150}
+                  className="w-[14rem] md:w-[16rem] h-auto "
+                />
+              </Link>
+              <button
+                type="button"
+                onClick={toggleDrawer}
+                aria-label="Close navigation menu"
+              >
+                <GrFormClose size={30} className=" h-[20px]" />
+              </button>
+            </div>
 
-          <div>
-            <ul className="md:px-[2rem] flex flex-col md:gap-[2.6rem]">
-              {linksO.map((el: { title: string; link: string }, i: number) => (
+            <div>
+              <ul className="md:px-[2rem] flex flex-col md:gap-[2.6rem]">
+                {linksO.map((el: { title: string; link: string }, i: number) => (
 
-                <Link href={`${el.link}`} key={i}>
-                  <li
-                    className={`text-link border-t-[0.5px] border-[rgba(0,0,0,0.16)] py-4 text-center ${splitPath === el.link
-                      ? "active !text-primary font-bold"
-                      : ""
-                      }`}
-                    onClick={toggleDrawer}
-                  >{el.title} </li>
-                </Link>
+                  <Link href={`${el.link}`} key={i}>
+                    <li
+                      className={`text-link border-t-[0.5px] border-[rgba(0,0,0,0.16)] py-4 text-center ${splitPath === el.link
+                        ? "active !text-primary font-bold"
+                        : ""
+                        }`}
+                      onClick={toggleDrawer}
+                    >{el.title} </li>
+                  </Link>
 
-              ))}
-            </ul>
-          </div>
-          {/* <div className="center gap-[1.5rem]">
-            <button className="btn text-link">Portfolio</button>
-          </div> */}
-        </nav>
-      </Drawer>
+                ))}
+              </ul>
+            </div>
+            {/* <div className="center gap-[1.5rem]">
+              <button className="btn text-link">Portfolio</button>
+            </div> */}
+          </nav>
+        </Drawer>
+      )}
 
       {/* Desktop */}
 

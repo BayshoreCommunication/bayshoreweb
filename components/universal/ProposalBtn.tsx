@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import React from 'react';
 import { AiOutlineRight } from 'react-icons/ai';
-import '../../app/globals.css';
 
 const ProposalBtn = () => {
   return (

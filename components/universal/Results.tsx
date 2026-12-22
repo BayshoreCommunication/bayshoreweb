@@ -46,235 +46,51 @@ const Results: React.FC<resultInfo> = ({ heading }) => {
 
 export default Results;
 
-let logos: {
-  link: "/assets/client-logo/swop.svg";
-  alt: "swop";
-}[];
+const clientLogos = [
+  { src: "/assets/client-logo/apex.svg", alt: "Apex Advisors", className: "w-[12rem]" },
+  { src: "/assets/client-logo/elite-spa.svg", alt: "Elite Spa", className: "w-[12rem]" },
+  { src: "/assets/client-logo/super-equestrian.svg", alt: "Super Equestrian", className: "w-[12rem]" },
+  { src: "/assets/client-logo/klothen.svg", alt: "Klothen", className: "w-[12rem]" },
+  { src: "/assets/client-logo/the-cat-flix.svg", alt: "The Cat Flix", className: "w-[12rem]" },
+  { src: "/assets/client-logo/trip-law.svg", alt: "Trip Law", className: "w-[12rem]" },
+  { src: "/assets/client-logo/aireserv.svg", alt: "Aire Serv", className: "w-[12rem]" },
+  { src: "/assets/client-logo/butterfly-foundation.svg", alt: "Butterfly Foundation", className: "w-[12rem]" },
+  { src: "/assets/client-logo/aci-logo.png", alt: "ACI", className: "w-[7rem]" },
+  { src: "/assets/client-logo/huraia.svg", alt: "Huraia", className: "w-[12rem]" },
+  { src: "/assets/client-logo/nazara.svg", alt: "Nazara", className: "w-[12rem]" },
+  { src: "/assets/client-logo/robert-johnson.svg", alt: "Robert Johnson", className: "w-[12rem]" },
+  { src: "/assets/client-logo/butterfly.svg", alt: "Butterfly", className: "w-[12rem]" },
+  { src: "/assets/client-logo/embark-logo.png", alt: "Embark", className: "w-[12rem]" },
+  { src: "/assets/client-logo/letmates-logo.png", alt: "Letmates", className: "w-[12rem]" },
+  { src: "/assets/client-logo/carter-injury-law.png", alt: "Carter Injury Law", className: "w-[12rem]" },
+  { src: "/assets/client-logo/melamed-law.png", alt: "Melamed Law", className: "w-[12rem]" },
+  { src: "/assets/client-logo/essence-VFX.png", alt: "Essence VFX", className: "w-[12rem]" },
+  { src: "/assets/client-logo/zarin-associates.png", alt: "Zarin Associates", className: "w-[12rem]" },
+  { src: "/assets/client-logo/tiki-travel.png", alt: "Tiki Travel", className: "w-[12rem]" },
+  { src: "/assets/client-logo/Tampa-Motion1.png", alt: "Tampa Motion", className: "w-[12rem]" },
+  { src: "/assets/client-logo/bully-projects.png", alt: "Bully Projects", className: "w-[12rem]" },
+  { src: "/assets/client-logo/Golden-Wealth.png", alt: "Golden Wealth", className: "w-[12rem]" },
+  { src: "/assets/client-logo/Hess@2x.png", alt: "Hess", className: "w-[12rem]" },
+  { src: "/assets/client-logo/MC-Culloch-Law.png", alt: "McCulloch Law", className: "w-[12rem]" },
+  { src: "/assets/client-logo/NOVASTRA-OFFICIAL.png", alt: "Novastra", className: "w-[12rem]" },
+  { src: "/assets/client-logo/Prestige.png", alt: "Prestige", className: "w-[12rem]" },
+  { src: "/assets/client-logo/Tripathi-Vongsyprasom.png", alt: "Tripathi Vongsyprasom", className: "w-[12rem]" },
+];
 
 const ClientLogos = () => {
   return (
     <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 justify-center gap-x-20 gap-y-[5rem] justify-items-center items-center lg:mb-20 lg:mt-10">
-      <Image
-        src="/assets/client-logo/apex.svg"
-        alt="marketing"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/elite-spa.svg"
-        alt="elite-spa"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/super-equestrian.svg"
-        alt="super-equestrian"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/klothen.svg"
-        alt="klothen"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/the-cat-flix.svg"
-        alt="the-cat-flix"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/trip-law.svg"
-        alt="trip-law"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/aireserv.svg"
-        alt="aireserv"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/butterfly-foundation.svg"
-        alt="aireserv"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/aci-logo.png"
-        alt="aireserv"
-        width={400}
-        height={400}
-        className="w-[7rem]"
-      />
-      <Image
-        src="/assets/client-logo/huraia.svg"
-        alt="huraia"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />{" "}
-      <Image
-        src="/assets/client-logo/nazara.svg"
-        alt="nazara"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />{" "}
-      <Image
-        src="/assets/client-logo/robert-johnson.svg"
-        alt="robert-johnson"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/butterfly.svg"
-        alt="butterfly"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/embark-logo.png"
-        alt="butterfly"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      {/* <Image
-        src="/assets/client-logo/fitly-logo.png"
-        alt="butterfly"
-        width={400}
-        height={400}
-        className="w-[8rem] h-[5.5rem]"
-      /> */}
-      <Image
-        src="/assets/client-logo/letmates-logo.png"
-        alt="butterfly"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-       {/* <Image
-        src="/assets/client-logo/sheba-logo.png"
-        alt="butterfly"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />  */}
-      <Image
-        src="/assets/client-logo/carter-injury-law.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/melamed-law.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/essence-VFX.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/zarin-associates.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/tiki-travel.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/Tampa-Motion1.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      {/* <Image
-        src="/assets/client-logo/uncle.jpg"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      /> */}
-      <Image
-        src="/assets/client-logo/bully-projects.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-
-
-      <Image
-        src="/assets/client-logo/Golden-Wealth.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/Hess@2x.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/MC-Culloch-Law.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/NOVASTRA-OFFICIAL.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      <Image
-        src="/assets/client-logo/Prestige.png"
-        alt="Prestige Logo"
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      
-      <Image
-        src="/assets/client-logo/Tripathi-Vongsyprasom.png"
-        alt=""
-        width={400}
-        height={400}
-        className="w-[12rem]"
-      />
-      
+      {clientLogos.map((logo) => (
+        <Image
+          key={logo.src}
+          src={logo.src}
+          alt={logo.alt}
+          width={240}
+          height={120}
+          loading="lazy"
+          className={`${logo.className} h-auto`}
+        />
+      ))}
     </div>
   );
 };

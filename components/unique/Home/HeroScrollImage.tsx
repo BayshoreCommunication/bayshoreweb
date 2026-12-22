@@ -10,9 +10,10 @@ const HeroScrollImage = () => {
           height={600}
           className='w-full h-auto py-5'
           autoPlay
-          preload='auto'
+          preload='metadata'
           loop
           muted
+          playsInline
         >
           <source src='/assets/hero-video.mp4' type='video/mp4' />
         </video>
